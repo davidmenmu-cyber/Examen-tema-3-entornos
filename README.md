@@ -10,6 +10,7 @@
 <!--empiezo con el cuerpo-->
 <body>
     <h1>El club de robótica del futuro</h1>
+    <h1>El club de robótica del futuro</h1>
     <p>El club de robot del centro Aria es uno de los clubs mas prestigiosos de todo el mundo, 
         este club es el mas avanzado en 
         la investigacion de la robótica en toda España y una de los mejores en todo el mundo.</p>
